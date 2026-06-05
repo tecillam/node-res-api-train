@@ -1,0 +1,30 @@
+### Recuperar todas las peliculas
+GET http://localhost:1234/movies
+
+### Rescuperar una pelicula por ID
+GET http://localhost:1234/movies/5ad1a235-0d9c-410a-b32b-220d91689a08
+
+### Recuperar todas las  pelis por genero
+GET http://localhost:1234/movies?genre=drama
+
+### Crear una película con  POST
+POST http://localhost:1234/movies
+Content-Type: application/json
+
+{
+    "title": "The God Father",
+    "year": 1972,
+    "director": "Francis Ford Coppola",
+    "duration": 175,
+    "poster": "./scorpionMatero.png",
+    "genre": ["Drama", "Crime"],
+    "rate": 0
+}
+
+###  Actualizar una pelicula con PATCH
+PATCH http://localhost:1234/movies/dcdd0fad-a94c-4810-8acc-5f108d3b18c3
+Content-Type: application/json
+
+{
+    "year": 1994
+}
