@@ -12,8 +12,8 @@ POST http://localhost:1234/movies
 Content-Type: application/json
 
 {
-    "title": "The God Father",
-    "year": 1972,
+    "title": "The God Father 2",
+    "year": 1973,
     "director": "Francis Ford Coppola",
     "duration": 175,
     "poster": "./scorpionMatero.png",
@@ -28,3 +28,6 @@ Content-Type: application/json
 {
     "year": 1994
 }
+
+### Eliminar una pelicula por ID
+DELETE http://localhost:1234/movies/e7fe3594-8fd2-4cde-803e-852d803170b3

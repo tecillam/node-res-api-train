@@ -2,7 +2,8 @@
   "name": "api-rest-express",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "app.js",
+  "type": "module",
   "scripts": {
     "start": "node app.js",
     "dev": "node --watch app.js"
@@ -10,13 +11,23 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
+    "eslint": "^9.14.0",
     "standard": "^17.1.2"
   },
   "dependencies": {
     "cors": "^2.8.6",
     "express": "5.2.1",
     "zod": "4.4.3"
+  },
+  "eslintConfig": {
+    "extends": "standard",
+    "rules": {
+      "space-before-function-paren": "off"
+    },
+    "parserOptions": {
+      "ecmaVersion": "latest",
+      "sourceType": "module"
+    }
   }
 }
